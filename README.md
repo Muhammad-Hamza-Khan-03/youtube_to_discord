@@ -2,7 +2,7 @@
 
 A LangGraph automation project that extracts insights from YouTube transcripts and prepares draft content for Discord delivery. The project is in development; its repository documents setup, dry-run checks, persistence, and monitoring integrations.
 
-[Portfolio case study](https://hamza-khan-portfolio.hamzakhan102003.chatgpt.site/projects/youtube-discord/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/)
+[Portfolio case study](https://muhammadhamzakhan.vercel.app/projects/youtube-discord/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/)
 
 ## Workflow and scope
 
