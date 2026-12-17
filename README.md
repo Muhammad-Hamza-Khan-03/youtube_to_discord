@@ -6,7 +6,9 @@ A LangGraph automation project that extracts insights from YouTube transcripts a
 
 ## Workflow and scope
 
-The workflow connects transcript extraction, insight selection, structured content preparation, persistence, and Discord integration. The setup below includes a dry-run option for checking the pipeline without delivery side effects. No delivery-volume or latency benchmark is claimed.
+A Python and LangGraph workflow that extracts insights from YouTube transcripts and prepares drafts for Discord. Pydantic validates the structured drafts, SQLModel stores project data in SQLite, and Prometheus metrics and structured JSON logs make node activity easier to inspect. The project config supports Groq and Gemini model paths.
+
+Use `python main.py --dry-run` to avoid posting to Discord. It can still depend on transcript fetches and configured model or storage services. For a no-network test, stub the providers. No delivery-volume or latency benchmark is claimed.
 
 ## 🛠 Tech Stack
 - **Engine**: Python 3.12+, LangGraph
@@ -34,7 +36,7 @@ The workflow connects transcript extraction, insight selection, structured conte
 4. **Run**:
    ```bash
    python main.py
-   # Test without side effects
+   # Check without posting to Discord
    python main.py --dry-run
    ```
 
