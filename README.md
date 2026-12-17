@@ -10,6 +10,10 @@ A Python and LangGraph workflow that extracts insights from YouTube transcripts 
 
 Use `python main.py --dry-run` to avoid posting to Discord. It can still depend on transcript fetches and configured model or storage services. For a no-network test, stub the providers. No delivery-volume or latency benchmark is claimed.
 
+## Orchestration and diagnostics
+
+This LangGraph transcript-to-Discord automation handles information extraction before delivery. Agent orchestration separates transcript processing, insight scoring and draft approval from the Discord notification step. A dry run skips Discord delivery. Structured logging and Prometheus instrumentation help trace the run; configured transcript and model calls may still occur.
+
 ## 🛠 Tech Stack
 - **Engine**: Python 3.12+, LangGraph
 - **LLMs**: Groq (Primary: Llama-3.3-70B), Gemini (Fallback: 2.0-Flash)
